@@ -1,0 +1,502 @@
+{
+  "myocardial infarction": {
+    "simple_name": "Heart Attack",
+    "meaning": "A serious medical emergency where blood flow to the heart muscle is suddenly blocked, causing damage to the heart.",
+    "category": "Cardiology"
+  },
+  "hypertension": {
+    "simple_name": "High Blood Pressure",
+    "meaning": "A condition where the blood pressure is consistently too high, putting extra strain on the heart and blood vessels.",
+    "category": "Cardiology"
+  },
+  "hypotension": {
+    "simple_name": "Low Blood Pressure",
+    "meaning": "A condition where blood pressure is lower than normal, which can cause dizziness or fainting.",
+    "category": "Cardiology"
+  },
+  "arrhythmia": {
+    "simple_name": "Irregular Heartbeat",
+    "meaning": "A problem with the rate or rhythm of the heartbeat, causing it to beat too fast, too slow, or unevenly.",
+    "category": "Cardiology"
+  },
+  "bradycardia": {
+    "simple_name": "Slow Heart Rate",
+    "meaning": "A condition where the heart beats too slowly, usually fewer than 60 beats per minute at rest.",
+    "category": "Cardiology"
+  },
+  "tachycardia": {
+    "simple_name": "Fast Heart Rate",
+    "meaning": "A condition where the heart beats too fast, usually over 100 beats per minute at rest.",
+    "category": "Cardiology"
+  },
+  "atherosclerosis": {
+    "simple_name": "Hardening Of The Arteries",
+    "meaning": "A buildup of fats, cholesterol, and other substances on the artery walls, which can restrict blood flow.",
+    "category": "Cardiology"
+  },
+  "angina": {
+    "simple_name": "Chest Pain",
+    "meaning": "Chest pain or discomfort that happens when the heart muscle does not get enough oxygen-rich blood.",
+    "category": "Cardiology"
+  },
+  "cardiomegaly": {
+    "simple_name": "Enlarged Heart",
+    "meaning": "An enlargement of the heart, which is usually a sign of another underlying condition.",
+    "category": "Cardiology"
+  },
+  "atrial fibrillation": {
+    "simple_name": "Irregular Heart Rhythm",
+    "meaning": "An irregular and often rapid heart rhythm that can lead to blood clots and increase the risk of stroke.",
+    "category": "Cardiology"
+  },
+  "hyperlipidemia": {
+    "simple_name": "High Cholesterol",
+    "meaning": "An abnormally high concentration of fats or lipids, such as cholesterol, in the blood.",
+    "category": "Cardiology"
+  },
+  "pericarditis": {
+    "simple_name": "Heart Sac Inflammation",
+    "meaning": "Swelling and irritation of the thin, sac-like membrane surrounding the heart.",
+    "category": "Cardiology"
+  },
+  "ischemia": {
+    "simple_name": "Reduced Blood Flow",
+    "meaning": "An inadequate blood supply to an organ or part of the body, especially the heart muscle.",
+    "category": "Cardiology"
+  },
+  "cephalalgia": {
+    "simple_name": "Headache",
+    "meaning": "Pain in any part of the head, including the scalp, face, and neck.",
+    "category": "Neurology"
+  },
+  "syncope": {
+    "simple_name": "Fainting",
+    "meaning": "A temporary loss of consciousness usually related to insufficient blood flow to the brain.",
+    "category": "Neurology"
+  },
+  "paresthesia": {
+    "simple_name": "Numbness Or Tingling",
+    "meaning": "An abnormal skin sensation, such as tingling, tickling, or burning, often called pins and needles.",
+    "category": "Neurology"
+  },
+  "epilepsy": {
+    "simple_name": "Seizure Disorder",
+    "meaning": "A brain disorder characterized by repeated seizures, which are sudden rushes of electrical activity in the brain.",
+    "category": "Neurology"
+  },
+  "dysphasia": {
+    "simple_name": "Difficulty Speaking",
+    "meaning": "A language disorder that affects a person's ability to communicate, speak, or understand speech.",
+    "category": "Neurology"
+  },
+  "neuropathy": {
+    "simple_name": "Nerve Damage",
+    "meaning": "Damage or dysfunction of one or more nerves, typically causing numbness, tingling, and pain in the hands and feet.",
+    "category": "Neurology"
+  },
+  "meningitis": {
+    "simple_name": "Brain Cover Inflammation",
+    "meaning": "An inflammation of the protective membranes covering the brain and spinal cord, usually caused by an infection.",
+    "category": "Neurology"
+  },
+  "encephalitis": {
+    "simple_name": "Brain Inflammation",
+    "meaning": "Inflammation of the active tissues of the brain, usually caused by a viral infection.",
+    "category": "Neurology"
+  },
+  "hemiplegia": {
+    "simple_name": "One-Sided Paralysis",
+    "meaning": "Paralysis or severe weakness affecting only one side of the body, often caused by a stroke.",
+    "category": "Neurology"
+  },
+  "transient ischemic attack": {
+    "simple_name": "Mini-Stroke",
+    "meaning": "A temporary blockage of blood flow to the brain that causes stroke-like symptoms but resolves quickly without permanent damage.",
+    "category": "Neurology"
+  },
+  "dementia": {
+    "simple_name": "Cognitive Decline",
+    "meaning": "A decline in mental ability, such as memory loss and thinking skills, severe enough to interfere with daily life.",
+    "category": "Neurology"
+  },
+  "hyperesthesia": {
+    "simple_name": "Increased Sensitivity To Touch",
+    "meaning": "An abnormal increase in sensitivity to physical stimuli, such as touch, sound, or light.",
+    "category": "Neurology"
+  },
+  "neuralgia": {
+    "simple_name": "Nerve Pain",
+    "meaning": "Sharp, shocking, or severe pain that follows the path of an irritated or damaged nerve.",
+    "category": "Neurology"
+  },
+  "dyspnea": {
+    "simple_name": "Shortness Of Breath",
+    "meaning": "Difficult or labored breathing, often described as an intense tightening in the chest.",
+    "category": "Pulmonology"
+  },
+  "tachypnea": {
+    "simple_name": "Rapid Breathing",
+    "meaning": "Abnormally rapid breathing, typically more than 20 breaths per minute in adults.",
+    "category": "Pulmonology"
+  },
+  "bradypnea": {
+    "simple_name": "Slow Breathing",
+    "meaning": "Abnormally slow breathing, typically fewer than 12 breaths per minute in adults.",
+    "category": "Pulmonology"
+  },
+  "hemoptysis": {
+    "simple_name": "Coughing Up Blood",
+    "meaning": "Coughing or spitting up blood or bloody mucus originating from the lungs or airways.",
+    "category": "Pulmonology"
+  },
+  "bronchitis": {
+    "simple_name": "Airway Inflammation",
+    "meaning": "Inflammation of the lining of the bronchial tubes, which carry air to and from your lungs.",
+    "category": "Pulmonology"
+  },
+  "asthma": {
+    "simple_name": "Chronic Airway Swelling",
+    "meaning": "A condition where airways narrow, swell, and produce extra mucus, making breathing difficult.",
+    "category": "Pulmonology"
+  },
+  "pneumonia": {
+    "simple_name": "Lung Infection",
+    "meaning": "An infection that inflames the air sacs in one or both lungs, which may fill with fluid or pus.",
+    "category": "Pulmonology"
+  },
+  "pleurisy": {
+    "simple_name": "Lung Lining Inflammation",
+    "meaning": "Inflammation of the membranes that cover the lungs and line the chest cavity, causing sharp chest pain when breathing.",
+    "category": "Pulmonology"
+  },
+  "atelectasis": {
+    "simple_name": "Collapsed Lung",
+    "meaning": "A complete or partial collapse of a lung or lobe of a lung, occurring when the tiny air sacs deflate.",
+    "category": "Pulmonology"
+  },
+  "apnea": {
+    "simple_name": "Paused Breathing",
+    "meaning": "A temporary pause or suspension of breathing, often occurring during sleep.",
+    "category": "Pulmonology"
+  },
+  "cyanosis": {
+    "simple_name": "Bluish Skin Color",
+    "meaning": "A bluish discoloration of the skin and lips, caused by a lack of oxygen in the blood.",
+    "category": "Pulmonology"
+  },
+  "orthopnea": {
+    "simple_name": "Breathing Difficulty When Lying Down",
+    "meaning": "Shortness of breath that occurs when lying flat, requiring the person to sit or prop themselves up to breathe.",
+    "category": "Pulmonology"
+  },
+  "sputum": {
+    "simple_name": "Phlegm",
+    "meaning": "Mucus or phlegm coughed up from the lower airways, distinct from saliva.",
+    "category": "Pulmonology"
+  },
+  "dysphagia": {
+    "simple_name": "Difficulty Swallowing",
+    "meaning": "Difficulty or discomfort in swallowing, making it hard to move food or liquid from mouth to stomach.",
+    "category": "Gastroenterology"
+  },
+  "dyspepsia": {
+    "simple_name": "Indigestion",
+    "meaning": "A persistent or recurrent discomfort in the upper abdomen, often described as indigestion or stomach upset.",
+    "category": "Gastroenterology"
+  },
+  "hematemesis": {
+    "simple_name": "Vomiting Blood",
+    "meaning": "The vomiting of blood, which may look bright red or dark brown like coffee grounds, indicating bleeding in the upper digestive tract.",
+    "category": "Gastroenterology"
+  },
+  "gastroesophageal reflux": {
+    "simple_name": "Acid Reflux",
+    "meaning": "A condition where stomach acid flows back into the food pipe, causing heartburn or irritation.",
+    "category": "Gastroenterology"
+  },
+  "gastritis": {
+    "simple_name": "Stomach Lining Inflammation",
+    "meaning": "Inflammation, irritation, or swelling of the protective lining of the stomach.",
+    "category": "Gastroenterology"
+  },
+  "cholecystitis": {
+    "simple_name": "Gallbladder Inflammation",
+    "meaning": "Inflammation of the gallbladder, typically caused by gallstones blocking the release of bile.",
+    "category": "Gastroenterology"
+  },
+  "hepatomegaly": {
+    "simple_name": "Enlarged Liver",
+    "meaning": "An enlargement of the liver beyond its normal size, indicating potential liver disease.",
+    "category": "Gastroenterology"
+  },
+  "ascites": {
+    "simple_name": "Fluid Buildup In The Belly",
+    "meaning": "An abnormal buildup of fluid in the abdomen that can cause swelling, pressure, and discomfort.",
+    "category": "Gastroenterology"
+  },
+  "cirrhosis": {
+    "simple_name": "Liver Scarring",
+    "meaning": "Late-stage scarring of the liver caused by chronic liver diseases, which impairs liver function.",
+    "category": "Gastroenterology"
+  },
+  "colitis": {
+    "simple_name": "Colon Inflammation",
+    "meaning": "Inflammation of the inner lining of the colon, which can cause abdominal pain and diarrhea.",
+    "category": "Gastroenterology"
+  },
+  "gastroenteritis": {
+    "simple_name": "Stomach Flu",
+    "meaning": "An infection of the stomach and intestines marked by watery diarrhea, cramps, and vomiting.",
+    "category": "Gastroenterology"
+  },
+  "melena": {
+    "simple_name": "Dark Tarry Stools",
+    "meaning": "Dark, black, tarry stools containing digested blood, usually indicating bleeding in the upper digestive tract.",
+    "category": "Gastroenterology"
+  },
+  "pruritus ani": {
+    "simple_name": "Anal Itching",
+    "meaning": "Intense, persistent itching of the skin around the anus.",
+    "category": "Gastroenterology"
+  },
+  "osteoarthritis": {
+    "simple_name": "Joint Wear-And-Tear Arthritis",
+    "meaning": "The most common form of arthritis, occurring when the protective cartilage on the ends of bones wears down over time.",
+    "category": "Orthopedics"
+  },
+  "osteoporosis": {
+    "simple_name": "Weak Bones",
+    "meaning": "A bone disease that develops when bone mineral density and bone mass decrease, making bones weak and brittle.",
+    "category": "Orthopedics"
+  },
+  "fracture": {
+    "simple_name": "Broken Bone",
+    "meaning": "A complete or partial break in a bone, usually caused by injury or trauma.",
+    "category": "Orthopedics"
+  },
+  "scoliosis": {
+    "simple_name": "Curved Spine",
+    "meaning": "A sideways curvature of the spine that occurs most often during the growth spurt before puberty.",
+    "category": "Orthopedics"
+  },
+  "lordosis": {
+    "simple_name": "Swayback",
+    "meaning": "An excessive inward curve of the lower spine, making the buttocks appear more prominent.",
+    "category": "Orthopedics"
+  },
+  "kyphosis": {
+    "simple_name": "Hunchback",
+    "meaning": "An exaggerated, forward rounding of the upper back, leading to a slouching posture.",
+    "category": "Orthopedics"
+  },
+  "tendonitis": {
+    "simple_name": "Tendon Inflammation",
+    "meaning": "Inflammation or irritation of a tendon, which attaches muscle to bone, causing pain and tenderness.",
+    "category": "Orthopedics"
+  },
+  "bursitis": {
+    "simple_name": "Joint Sac Inflammation",
+    "meaning": "Inflammation of a bursa, a small, fluid-filled sac that cushions bones, tendons, and muscles near joints.",
+    "category": "Orthopedics"
+  },
+  "subluxation": {
+    "simple_name": "Partial Joint Dislocation",
+    "meaning": "A partial or incomplete dislocation of a joint, where the bone is slightly out of its normal position.",
+    "category": "Orthopedics"
+  },
+  "myalgia": {
+    "simple_name": "Muscle Pain",
+    "meaning": "Pain or soreness in the muscles, often caused by tension, overuse, or injury.",
+    "category": "Orthopedics"
+  },
+  "arthralgia": {
+    "simple_name": "Joint Pain",
+    "meaning": "Pain in one or more joints, which can be caused by injury, infection, or arthritis.",
+    "category": "Orthopedics"
+  },
+  "osteomyelitis": {
+    "simple_name": "Bone Infection",
+    "meaning": "An infection in a bone, which can reach the bone through the bloodstream or from nearby infected tissue.",
+    "category": "Orthopedics"
+  },
+  "hyperthyroidism": {
+    "simple_name": "Overactive Thyroid",
+    "meaning": "A condition where the thyroid gland produces too much thyroid hormone, speeding up the body's metabolism.",
+    "category": "Endocrinology"
+  },
+  "hypothyroidism": {
+    "simple_name": "Underactive Thyroid",
+    "meaning": "A condition where the thyroid gland does not produce enough thyroid hormone, slowing down the body's metabolism.",
+    "category": "Endocrinology"
+  },
+  "diabetes mellitus": {
+    "simple_name": "Diabetes",
+    "meaning": "A chronic disease that affects how the body uses blood sugar, leading to high glucose levels in the blood.",
+    "category": "Endocrinology"
+  },
+  "hypoglycemia": {
+    "simple_name": "Low Blood Sugar",
+    "meaning": "A condition where the blood sugar level is lower than the healthy range, causing shakiness or sweating.",
+    "category": "Endocrinology"
+  },
+  "hyperglycemia": {
+    "simple_name": "High Blood Sugar",
+    "meaning": "An abnormally high level of sugar in the blood, which is a hallmark sign of diabetes.",
+    "category": "Endocrinology"
+  },
+  "polydipsia": {
+    "simple_name": "Excessive Thirst",
+    "meaning": "Abnormal or extreme thirst that is not satisfied by drinking liquids, often a symptom of high blood sugar.",
+    "category": "Endocrinology"
+  },
+  "polyuria": {
+    "simple_name": "Excessive Urination",
+    "meaning": "The production of abnormally large volumes of urine, often a symptom of high blood sugar or diabetes.",
+    "category": "Endocrinology"
+  },
+  "goiter": {
+    "simple_name": "Enlarged Thyroid",
+    "meaning": "An abnormal enlargement of the thyroid gland, which can cause a visible swelling in the neck.",
+    "category": "Endocrinology"
+  },
+  "hirsutism": {
+    "simple_name": "Excessive Hair Growth",
+    "meaning": "A condition in women that results in excessive growth of dark or coarse hair in a male-like pattern.",
+    "category": "Endocrinology"
+  },
+  "adrenal insufficiency": {
+    "simple_name": "Underactive Adrenal Glands",
+    "meaning": "A condition where the adrenal glands do not produce enough essential hormones like cortisol.",
+    "category": "Endocrinology"
+  },
+  "gynecomastia": {
+    "simple_name": "Swollen Male Breast Tissue",
+    "meaning": "An enlargement of breast gland tissue in boys or men, caused by a hormone imbalance.",
+    "category": "Endocrinology"
+  },
+  "acromegaly": {
+    "simple_name": "Hormonal Growth Disorder",
+    "meaning": "A rare hormonal disorder where the body produces too much growth hormone, causing enlargement of hands, feet, and face.",
+    "category": "Endocrinology"
+  },
+  "pruritus": {
+    "simple_name": "Itching",
+    "meaning": "An uncomfortable, irritating skin sensation that creates an urge to scratch.",
+    "category": "Dermatology"
+  },
+  "erythema": {
+    "simple_name": "Skin Redness",
+    "meaning": "Redness of the skin, caused by increased blood flow in superficial capillaries, often due to injury or irritation.",
+    "category": "Dermatology"
+  },
+  "urticaria": {
+    "simple_name": "Hives",
+    "meaning": "Red, itchy, raised welts on the skin that can be triggered by allergic reactions, stress, or infections.",
+    "category": "Dermatology"
+  },
+  "dermatitis": {
+    "simple_name": "Skin Inflammation",
+    "meaning": "A general term that describes skin irritation or inflammation, causing dry, itchy skin or rashes.",
+    "category": "Dermatology"
+  },
+  "alopecia": {
+    "simple_name": "Hair Loss",
+    "meaning": "Hair loss or baldness, which can affect the scalp or the entire body and may be temporary or permanent.",
+    "category": "Dermatology"
+  },
+  "xerosis": {
+    "simple_name": "Abnormally Dry Skin",
+    "meaning": "Medical term for abnormally dry skin, which can become flaky, itchy, or cracked.",
+    "category": "Dermatology"
+  },
+  "diaphoresis": {
+    "simple_name": "Heavy Sweating",
+    "meaning": "Excessive or heavy sweating as a response to a medical condition or drug rather than heat or exercise.",
+    "category": "Dermatology"
+  },
+  "ecchymosis": {
+    "simple_name": "Bruise",
+    "meaning": "A discoloration of the skin resulting from bleeding from ruptured blood vessels underneath, commonly known as a flat bruise.",
+    "category": "Dermatology"
+  },
+  "papule": {
+    "simple_name": "Small Skin Bump",
+    "meaning": "A small, solid, raised bump on the skin with distinct borders, such as a small pimple.",
+    "category": "Dermatology"
+  },
+  "pustule": {
+    "simple_name": "Pus-Filled Pimple",
+    "meaning": "A small, inflamed, pus-filled bump on the skin's surface, typical of acne.",
+    "category": "Dermatology"
+  },
+  "macule": {
+    "simple_name": "Flat Skin Spot",
+    "meaning": "A flat, distinct, colored area of skin that does not involve any change in thickness or texture.",
+    "category": "Dermatology"
+  },
+  "abscess": {
+    "simple_name": "Pus Pocket",
+    "meaning": "A painful collection of pus, usually caused by a bacterial infection, forming a swollen lump under the skin.",
+    "category": "Dermatology"
+  },
+  "anaphylaxis": {
+    "simple_name": "Severe Allergic Reaction",
+    "meaning": "A severe, potentially life-threatening allergic reaction that can occur within seconds or minutes of exposure to an allergen.",
+    "category": "Emergency Medicine"
+  },
+  "hematoma": {
+    "simple_name": "Blood Pool",
+    "meaning": "A pool of mostly clotted blood that forms in an organ, tissue, or body space, usually caused by a broken blood vessel.",
+    "category": "Emergency Medicine"
+  },
+  "laceration": {
+    "simple_name": "Deep Cut",
+    "meaning": "A deep cut or tear in the skin or flesh, typically caused by injury.",
+    "category": "Emergency Medicine"
+  },
+  "contusion": {
+    "simple_name": "Bruise",
+    "meaning": "An injury, such as a bruise, that does not break the skin but causes bleeding from broken blood vessels underneath.",
+    "category": "Emergency Medicine"
+  },
+  "hypoxia": {
+    "simple_name": "Low Oxygen Levels",
+    "meaning": "A state in which oxygen is not available in sufficient amounts at the tissue level to maintain adequate body function.",
+    "category": "Emergency Medicine"
+  },
+  "hemorrhage": {
+    "simple_name": "Severe Bleeding",
+    "meaning": "An escape of blood from a ruptured blood vessel, especially when rapid and excessive.",
+    "category": "Emergency Medicine"
+  },
+  "sepsis": {
+    "simple_name": "Extreme Reaction To Infection",
+    "meaning": "A life-threatening medical emergency that happens when the body's response to an infection damages its own tissues and organs.",
+    "category": "Emergency Medicine"
+  },
+  "epistaxis": {
+    "simple_name": "Nosebleed",
+    "meaning": "Bleeding from the nose, caused by the burst of tiny blood vessels in the inner lining of the nose.",
+    "category": "Emergency Medicine"
+  },
+  "hypothermia": {
+    "simple_name": "Dangerously Low Body Temperature",
+    "meaning": "A medical emergency that occurs when your body loses heat faster than it can produce it, causing a dangerously low temperature.",
+    "category": "Emergency Medicine"
+  },
+  "hyperthermia": {
+    "simple_name": "Dangerously High Body Temperature",
+    "meaning": "An abnormally high body temperature, usually caused by exposure to extreme heat and failure of the body's cooling mechanisms.",
+    "category": "Emergency Medicine"
+  },
+  "asphyxia": {
+    "simple_name": "Suffocation",
+    "meaning": "A condition arising when the body is deprived of oxygen, causing unconsciousness or death.",
+    "category": "Emergency Medicine"
+  },
+  "edema": {
+    "simple_name": "Swelling",
+    "meaning": "Swelling caused by excess fluid trapped in your body's tissues, commonly in the legs, ankles, and feet.",
+    "category": "Emergency Medicine"
+  }
+}

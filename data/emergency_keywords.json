@@ -1,0 +1,998 @@
+[
+  {
+    "term": "cardiac arrest",
+    "severity": "High",
+    "category": "Cardiac",
+    "description": "Heart suddenly stops pumping blood. Synonym: asystole."
+  },
+  {
+    "term": "asystole",
+    "severity": "High",
+    "category": "Cardiac",
+    "description": "Flatline; cessation of electrical and mechanical activity in the heart. Synonym: cardiac arrest."
+  },
+  {
+    "term": "heart attack",
+    "severity": "High",
+    "category": "Cardiac",
+    "description": "Blockage of blood flow to the heart muscle. Synonym: myocardial infarction."
+  },
+  {
+    "term": "myocardial infarction",
+    "severity": "High",
+    "category": "Cardiac",
+    "description": "Blockage of blood flow to the heart muscle. Synonym: heart attack."
+  },
+  {
+    "term": "chest pain",
+    "severity": "High",
+    "category": "Cardiac",
+    "description": "Discomfort or pain in the chest, warning sign of heart failure or cardiac event. Synonym: angina."
+  },
+  {
+    "term": "angina pectoris",
+    "severity": "High",
+    "category": "Cardiac",
+    "description": "Chest pain due to reduced blood flow to the heart muscle. Synonym: angina."
+  },
+  {
+    "term": "ventricular fibrillation",
+    "severity": "High",
+    "category": "Cardiac",
+    "description": "Rapid, life-threatening heart rhythm that starts in the bottom chambers of the heart. Synonym: V-fib."
+  },
+  {
+    "term": "v-fib",
+    "severity": "High",
+    "category": "Cardiac",
+    "description": "Abbreviation for ventricular fibrillation, a lethal heart arrhythmia."
+  },
+  {
+    "term": "ventricular tachycardia",
+    "severity": "High",
+    "category": "Cardiac",
+    "description": "A rapid heartbeat that arises from improper electrical activity in the ventricles. Synonym: V-tach."
+  },
+  {
+    "term": "v-tach",
+    "severity": "High",
+    "category": "Cardiac",
+    "description": "Abbreviation for ventricular tachycardia, a life-threatening arrhythmia."
+  },
+  {
+    "term": "cardiogenic shock",
+    "severity": "High",
+    "category": "Cardiac",
+    "description": "A condition in which your heart suddenly can't pump enough blood to meet your body's needs."
+  },
+  {
+    "term": "aortic dissection",
+    "severity": "High",
+    "category": "Cardiac",
+    "description": "A serious condition in which a tear occurs in the inner layer of the body's main artery (aorta)."
+  },
+  {
+    "term": "pericardial tamponade",
+    "severity": "High",
+    "category": "Cardiac",
+    "description": "Compression of the heart due to fluid accumulation in the pericardial sac. Synonym: cardiac tamponade."
+  },
+  {
+    "term": "cardiac tamponade",
+    "severity": "High",
+    "category": "Cardiac",
+    "description": "Compression of the heart due to fluid accumulation in the pericardial sac. Synonym: pericardial tamponade."
+  },
+  {
+    "term": "hypertensive crisis",
+    "severity": "High",
+    "category": "Cardiac",
+    "description": "A severe increase in blood pressure that can lead to a stroke. Synonym: hypertensive emergency."
+  },
+  {
+    "term": "hypertensive emergency",
+    "severity": "High",
+    "category": "Cardiac",
+    "description": "Extremely high blood pressure causing organ damage. Synonym: hypertensive crisis."
+  },
+  {
+    "term": "acute coronary syndrome",
+    "severity": "High",
+    "category": "Cardiac",
+    "description": "A range of conditions associated with sudden, reduced blood flow to the heart. Synonym: ACS."
+  },
+  {
+    "term": "heart block",
+    "severity": "High",
+    "category": "Cardiac",
+    "description": "An abnormal heart rhythm where the heart beats too slowly. Synonym: AV block."
+  },
+  {
+    "term": "myocarditis",
+    "severity": "Medium",
+    "category": "Cardiac",
+    "description": "Inflammation of the middle layer of the heart wall."
+  },
+  {
+    "term": "acute heart failure",
+    "severity": "High",
+    "category": "Cardiac",
+    "description": "Sudden inability of the heart to pump sufficient blood to the body. Synonym: acute congestive heart failure."
+  },
+  {
+    "term": "asthma attack",
+    "severity": "High",
+    "category": "Respiratory",
+    "description": "Sudden worsening of asthma symptoms caused by the tightening of muscles around airways. Synonym: bronchospasm."
+  },
+  {
+    "term": "bronchospasm",
+    "severity": "High",
+    "category": "Respiratory",
+    "description": "Sudden constriction of the muscles in the walls of the bronchioles. Synonym: asthma attack."
+  },
+  {
+    "term": "status asthmaticus",
+    "severity": "High",
+    "category": "Respiratory",
+    "description": "A severe, life-threatening asthma attack that does not respond to standard treatments."
+  },
+  {
+    "term": "respiratory arrest",
+    "severity": "High",
+    "category": "Respiratory",
+    "description": "A life-threatening medical emergency characterized by the cessation of breathing. Synonym: apnea."
+  },
+  {
+    "term": "apnea",
+    "severity": "High",
+    "category": "Respiratory",
+    "description": "Temporary cessation of breathing, especially during sleep or emergency arrest. Synonym: respiratory arrest."
+  },
+  {
+    "term": "pulmonary embolism",
+    "severity": "High",
+    "category": "Respiratory",
+    "description": "A blockage in one of the pulmonary arteries in your lungs. Synonym: PE."
+  },
+  {
+    "term": "pneumothorax",
+    "severity": "High",
+    "category": "Respiratory",
+    "description": "A collapsed lung occurring when air leaks into the space between lung and chest wall."
+  },
+  {
+    "term": "asphyxiation",
+    "severity": "High",
+    "category": "Respiratory",
+    "description": "The state or process of being deprived of oxygen, which can result in unconsciousness or death. Synonym: suffocation."
+  },
+  {
+    "term": "suffocation",
+    "severity": "High",
+    "category": "Respiratory",
+    "description": "The state or process of being deprived of oxygen. Synonym: asphyxiation."
+  },
+  {
+    "term": "choking",
+    "severity": "High",
+    "category": "Respiratory",
+    "description": "Severe airway obstruction by a foreign object."
+  },
+  {
+    "term": "airway obstruction",
+    "severity": "High",
+    "category": "Respiratory",
+    "description": "Blockage in the airway passages preventing air from entering the lungs. Synonym: choking."
+  },
+  {
+    "term": "stridor",
+    "severity": "High",
+    "category": "Respiratory",
+    "description": "A harsh vibrating noise when breathing, caused by obstruction of the windpipe or larynx."
+  },
+  {
+    "term": "cyanosis",
+    "severity": "High",
+    "category": "Respiratory",
+    "description": "A bluish discoloration of the skin resulting from poor circulation or inadequate oxygenation of the blood."
+  },
+  {
+    "term": "acute respiratory distress syndrome",
+    "severity": "High",
+    "category": "Respiratory",
+    "description": "Fluid buildup in the tiny, elastic air sacs in your lungs. Synonym: ARDS."
+  },
+  {
+    "term": "ards",
+    "severity": "High",
+    "category": "Respiratory",
+    "description": "Abbreviation for acute respiratory distress syndrome."
+  },
+  {
+    "term": "pulmonary edema",
+    "severity": "High",
+    "category": "Respiratory",
+    "description": "A condition caused by excess fluid in the lungs. Synonym: lung congestion."
+  },
+  {
+    "term": "respiratory failure",
+    "severity": "High",
+    "category": "Respiratory",
+    "description": "Inability of the lungs to adequately transfer oxygen or remove carbon dioxide."
+  },
+  {
+    "term": "drowning",
+    "severity": "High",
+    "category": "Respiratory",
+    "description": "Suffocation caused by submersion in water or other liquid."
+  },
+  {
+    "term": "near drowning",
+    "severity": "High",
+    "category": "Respiratory",
+    "description": "Severe survival of a temporary suffocation by submersion in liquid."
+  },
+  {
+    "term": "copd exacerbation",
+    "severity": "Medium",
+    "category": "Respiratory",
+    "description": "Sudden worsening of chronic obstructive pulmonary disease symptoms."
+  },
+  {
+    "term": "stroke",
+    "severity": "High",
+    "category": "Neurological",
+    "description": "Damage to the brain from interruption of its blood supply. Synonym: cerebrovascular accident (CVA)."
+  },
+  {
+    "term": "cerebrovascular accident",
+    "severity": "High",
+    "category": "Neurological",
+    "description": "Damage to the brain from interruption of its blood supply. Synonym: stroke."
+  },
+  {
+    "term": "transient ischemic attack",
+    "severity": "High",
+    "category": "Neurological",
+    "description": "A brief stroke-like attack that, despite resolving, requires immediate clinical checks. Synonym: TIA."
+  },
+  {
+    "term": "tia",
+    "severity": "High",
+    "category": "Neurological",
+    "description": "Abbreviation for transient ischemic attack, a warning stroke."
+  },
+  {
+    "term": "seizure",
+    "severity": "High",
+    "category": "Neurological",
+    "description": "A sudden, uncontrolled electrical disturbance in the brain. Synonym: convulsion."
+  },
+  {
+    "term": "convulsion",
+    "severity": "High",
+    "category": "Neurological",
+    "description": "Sudden, violent, irregular movement of a limb or of the body. Synonym: seizure."
+  },
+  {
+    "term": "status epilepticus",
+    "severity": "High",
+    "category": "Neurological",
+    "description": "A seizure that lasts longer than 5 minutes, or having more than one seizure without recovering in between."
+  },
+  {
+    "term": "coma",
+    "severity": "High",
+    "category": "Neurological",
+    "description": "A state of deep unconsciousness that lasts for a prolonged period."
+  },
+  {
+    "term": "loss of consciousness",
+    "severity": "High",
+    "category": "Neurological",
+    "description": "Temporary or permanent lack of responsiveness and awareness. Synonym: blackout."
+  },
+  {
+    "term": "syncope",
+    "severity": "Medium",
+    "category": "Neurological",
+    "description": "Temporary loss of consciousness caused by a fall in blood pressure. Synonym: fainting."
+  },
+  {
+    "term": "fainting",
+    "severity": "Medium",
+    "category": "Neurological",
+    "description": "Temporary loss of consciousness. Synonym: syncope."
+  },
+  {
+    "term": "intracranial hemorrhage",
+    "severity": "High",
+    "category": "Neurological",
+    "description": "Bleeding inside the skull or brain structure."
+  },
+  {
+    "term": "meningitis",
+    "severity": "High",
+    "category": "Neurological",
+    "description": "Inflammation of brain and spinal cord membranes, typically caused by an infection."
+  },
+  {
+    "term": "encephalitis",
+    "severity": "High",
+    "category": "Neurological",
+    "description": "Inflammation of the brain, usually caused by a direct viral infection."
+  },
+  {
+    "term": "cerebral edema",
+    "severity": "High",
+    "category": "Neurological",
+    "description": "Excess fluid accumulation in the intracellular or extracellular spaces of the brain."
+  },
+  {
+    "term": "concussion",
+    "severity": "Medium",
+    "category": "Neurological",
+    "description": "A brain injury caused by a blow to the head or a violent shaking of the head and body."
+  },
+  {
+    "term": "traumatic brain injury",
+    "severity": "High",
+    "category": "Neurological",
+    "description": "Brain dysfunction caused by an outside force, usually a violent blow to the head. Synonym: TBI."
+  },
+  {
+    "term": "tbi",
+    "severity": "High",
+    "category": "Neurological",
+    "description": "Abbreviation for traumatic brain injury."
+  },
+  {
+    "term": "aneurysm rupture",
+    "severity": "High",
+    "category": "Neurological",
+    "description": "The bursting of a ballooning artery in the brain, causing sudden headache and hemorrhage. Synonym: ruptured aneurysm."
+  },
+  {
+    "term": "compound fracture",
+    "severity": "High",
+    "category": "Trauma",
+    "description": "A fracture in which the cracked bone pierces through the skin structure. Synonym: open fracture."
+  },
+  {
+    "term": "open fracture",
+    "severity": "High",
+    "category": "Trauma",
+    "description": "A fracture in which the cracked bone pierces through the skin structure. Synonym: compound fracture."
+  },
+  {
+    "term": "spinal cord injury",
+    "severity": "High",
+    "category": "Trauma",
+    "description": "Damage to the spinal cord causing temporary or permanent changes in its function. Synonym: spine trauma."
+  },
+  {
+    "term": "hemothorax",
+    "severity": "High",
+    "category": "Trauma",
+    "description": "A collection of blood in the space between the chest wall and the lung."
+  },
+  {
+    "term": "third-degree burn",
+    "severity": "High",
+    "category": "Trauma",
+    "description": "Severe burn damage destroying the outer layer of skin and the entire layer beneath it."
+  },
+  {
+    "term": "electrocution",
+    "severity": "High",
+    "category": "Trauma",
+    "description": "Injury or death caused by electric shock."
+  },
+  {
+    "term": "amputation",
+    "severity": "High",
+    "category": "Trauma",
+    "description": "The action of surgically or traumatically cutting off a limb."
+  },
+  {
+    "term": "gunshot wound",
+    "severity": "High",
+    "category": "Trauma",
+    "description": "Physical trauma caused by bullet penetration from a firearm."
+  },
+  {
+    "term": "stab wound",
+    "severity": "High",
+    "category": "Trauma",
+    "description": "Trauma inflicted by sharp objects, penetrating deeper tissues."
+  },
+  {
+    "term": "blunt force trauma",
+    "severity": "High",
+    "category": "Trauma",
+    "description": "Physical trauma to a body part by impact, injury or physical attack."
+  },
+  {
+    "term": "crush injury",
+    "severity": "High",
+    "category": "Trauma",
+    "description": "Injury by an object that causes compression of the body."
+  },
+  {
+    "term": "hypothermia",
+    "severity": "High",
+    "category": "Trauma",
+    "description": "A dangerous drop in body temperature, usually caused by prolonged exposure to cold."
+  },
+  {
+    "term": "heat stroke",
+    "severity": "High",
+    "category": "Trauma",
+    "description": "A condition caused by your body overheating, usually as a result of prolonged exposure to high temperatures."
+  },
+  {
+    "term": "frostbite",
+    "severity": "Medium",
+    "category": "Trauma",
+    "description": "Injury to body tissues caused by exposure to extreme cold, typically affecting the nose, fingers, or toes."
+  },
+  {
+    "term": "severe burn",
+    "severity": "High",
+    "category": "Trauma",
+    "description": "Large-scale surface burn, covering major body parts or joints."
+  },
+  {
+    "term": "flail chest",
+    "severity": "High",
+    "category": "Trauma",
+    "description": "A life-threatening medical condition that occurs when a segment of the rib cage breaks under extreme stress."
+  },
+  {
+    "term": "overdose",
+    "severity": "High",
+    "category": "Poisoning",
+    "description": "An excessive and dangerous dose of a drug or substance."
+  },
+  {
+    "term": "drug overdose",
+    "severity": "High",
+    "category": "Poisoning",
+    "description": "An excessive and dangerous dose of a drug. Synonym: overdose."
+  },
+  {
+    "term": "alcohol poisoning",
+    "severity": "High",
+    "category": "Poisoning",
+    "description": "A disturbance in behavior or mental function during or after alcohol consumption."
+  },
+  {
+    "term": "carbon monoxide poisoning",
+    "severity": "High",
+    "category": "Poisoning",
+    "description": "A toxic condition caused by inhaling carbon monoxide gas."
+  },
+  {
+    "term": "lead poisoning",
+    "severity": "Medium",
+    "category": "Poisoning",
+    "description": "A type of metal poisoning caused by lead in the body."
+  },
+  {
+    "term": "food poisoning",
+    "severity": "Medium",
+    "category": "Poisoning",
+    "description": "Illness caused by food contaminated with bacteria, viruses, parasites, or toxins."
+  },
+  {
+    "term": "snake bite",
+    "severity": "High",
+    "category": "Poisoning",
+    "description": "Injury caused by the bite of a snake, particularly a venomous one. Synonym: envenomation."
+  },
+  {
+    "term": "envenomation",
+    "severity": "High",
+    "category": "Poisoning",
+    "description": "The process by which venom is injected by the bite or sting of a venomous animal. Synonym: snake bite."
+  },
+  {
+    "term": "chemical burn",
+    "severity": "High",
+    "category": "Poisoning",
+    "description": "Damage to tissue caused by exposure to strong acids, bases, or corrosives."
+  },
+  {
+    "term": "inhalation injury",
+    "severity": "High",
+    "category": "Poisoning",
+    "description": "Damage to the respiratory tract or lungs from inhaling hot gases, steam, or toxic fumes."
+  },
+  {
+    "term": "pesticide poisoning",
+    "severity": "High",
+    "category": "Poisoning",
+    "description": "Toxicity resulting from exposure to agricultural pesticides."
+  },
+  {
+    "term": "cyanide poisoning",
+    "severity": "High",
+    "category": "Poisoning",
+    "description": "Toxicity caused by exposure to cyanide compounds, preventing cellular respiration."
+  },
+  {
+    "term": "accidental ingestion",
+    "severity": "High",
+    "category": "Poisoning",
+    "description": "Swallowing household chemicals, foreign objects, or harmful medications."
+  },
+  {
+    "term": "toxicity",
+    "severity": "Medium",
+    "category": "Poisoning",
+    "description": "The degree to which a chemical substance or a particular mixture of substances can damage an organism."
+  },
+  {
+    "term": "botulism",
+    "severity": "High",
+    "category": "Poisoning",
+    "description": "A rare and potentially fatal illness caused by a toxin produced by the bacterium Clostridium botulinum."
+  },
+  {
+    "term": "radiation sickness",
+    "severity": "High",
+    "category": "Poisoning",
+    "description": "Damage to your body caused by a large dose of radiation. Synonym: radiation poisoning."
+  },
+  {
+    "term": "hemorrhage",
+    "severity": "High",
+    "category": "Bleeding",
+    "description": "An escape of blood from a ruptured blood vessel, especially when profuse. Synonym: severe bleeding."
+  },
+  {
+    "term": "severe bleeding",
+    "severity": "High",
+    "category": "Bleeding",
+    "description": "An escape of blood from a ruptured blood vessel. Synonym: hemorrhage."
+  },
+  {
+    "term": "arterial bleeding",
+    "severity": "High",
+    "category": "Bleeding",
+    "description": "Bright red blood spurting from an artery, indicating a critical vascular rupture."
+  },
+  {
+    "term": "internal bleeding",
+    "severity": "High",
+    "category": "Bleeding",
+    "description": "Loss of blood that occurs from the vascular system into a body cavity or space."
+  },
+  {
+    "term": "hematemesis",
+    "severity": "High",
+    "category": "Bleeding",
+    "description": "The vomiting of blood, which may look like coffee grounds. Synonym: vomiting blood."
+  },
+  {
+    "term": "hemoptysis",
+    "severity": "High",
+    "category": "Bleeding",
+    "description": "The coughing up of blood or blood-stained mucus from the bronchi, larynx, trachea, or lungs. Synonym: coughing blood."
+  },
+  {
+    "term": "melena",
+    "severity": "High",
+    "category": "Bleeding",
+    "description": "Dark sticky feces containing partly digested blood, indicating upper gastrointestinal tract bleeding."
+  },
+  {
+    "term": "hematochezia",
+    "severity": "High",
+    "category": "Bleeding",
+    "description": "The passage of fresh blood through the anus, usually in or with stool."
+  },
+  {
+    "term": "epistaxis",
+    "severity": "Medium",
+    "category": "Bleeding",
+    "description": "Bleeding from the nose. Synonym: nosebleed."
+  },
+  {
+    "term": "subdural hematoma",
+    "severity": "High",
+    "category": "Bleeding",
+    "description": "A pool of blood between the brain and its outermost covering, caused by a ruptured vein."
+  },
+  {
+    "term": "epidural hematoma",
+    "severity": "High",
+    "category": "Bleeding",
+    "description": "Accumulation of blood between the skull and the dura mater, caused by an arterial tear."
+  },
+  {
+    "term": "subarachnoid hemorrhage",
+    "severity": "High",
+    "category": "Bleeding",
+    "description": "Bleeding in the space between the brain and the surrounding membrane (subarachnoid space). Synonym: SAH."
+  },
+  {
+    "term": "postpartum hemorrhage",
+    "severity": "High",
+    "category": "Bleeding",
+    "description": "Heavy bleeding after giving birth, a major obstetric emergency. Synonym: PPH."
+  },
+  {
+    "term": "ruptured spleen",
+    "severity": "High",
+    "category": "Bleeding",
+    "description": "A medical emergency that occurs when the surface of your spleen ruptures, causing massive internal bleeding."
+  },
+  {
+    "term": "hypovolemic shock",
+    "severity": "High",
+    "category": "Bleeding",
+    "description": "An emergency condition in which severe blood or other fluid loss makes the heart unable to pump enough blood."
+  },
+  {
+    "term": "anaphylaxis",
+    "severity": "High",
+    "category": "Allergic Reactions",
+    "description": "A severe, potentially life-threatening allergic reaction. Synonym: anaphylactic shock."
+  },
+  {
+    "term": "anaphylactic shock",
+    "severity": "High",
+    "category": "Allergic Reactions",
+    "description": "A severe, potentially life-threatening allergic reaction. Synonym: anaphylaxis."
+  },
+  {
+    "term": "hives",
+    "severity": "Low",
+    "category": "Allergic Reactions",
+    "description": "A skin rash with red, itchy, bumpy welts. Synonym: urticaria."
+  },
+  {
+    "term": "urticaria",
+    "severity": "Low",
+    "category": "Allergic Reactions",
+    "description": "A skin rash with red, itchy, bumpy welts. Synonym: hives."
+  },
+  {
+    "term": "angioedema",
+    "severity": "High",
+    "category": "Allergic Reactions",
+    "description": "Swelling of the lower layer of skin and tissue, often around the eyes and lips."
+  },
+  {
+    "term": "throat swelling",
+    "severity": "High",
+    "category": "Allergic Reactions",
+    "description": "Swelling in the throat or vocal cords, obstructing the airway. Synonym: laryngeal edema."
+  },
+  {
+    "term": "difficulty swallowing",
+    "severity": "Medium",
+    "category": "Allergic Reactions",
+    "description": "Sensation that food or liquid is stuck in the throat or chest. Synonym: dysphagia."
+  },
+  {
+    "term": "wheezing",
+    "severity": "Medium",
+    "category": "Allergic Reactions",
+    "description": "A whistling sound made while breathing, indicating narrowed airways."
+  },
+  {
+    "term": "systemic allergic reaction",
+    "severity": "High",
+    "category": "Allergic Reactions",
+    "description": "An allergic reaction that affects the whole body, rather than just one area."
+  },
+  {
+    "term": "allergic asthma",
+    "severity": "Medium",
+    "category": "Allergic Reactions",
+    "description": "Asthma symptoms triggered by an allergic reaction."
+  },
+  {
+    "term": "bee sting allergy",
+    "severity": "High",
+    "category": "Allergic Reactions",
+    "description": "Severe allergic sensitivity to bee venom, presenting risk of anaphylaxis."
+  },
+  {
+    "term": "peanut allergy",
+    "severity": "High",
+    "category": "Allergic Reactions",
+    "description": "Hypersensitivity to peanuts causing mild to fatal reactions."
+  },
+  {
+    "term": "penicillin allergy",
+    "severity": "High",
+    "category": "Allergic Reactions",
+    "description": "Allergic reaction to the antibiotic penicillin."
+  },
+  {
+    "term": "severe rash",
+    "severity": "Medium",
+    "category": "Allergic Reactions",
+    "description": "Widespread skin inflammation, blistered or presenting hives."
+  },
+  {
+    "term": "steven-johnson syndrome",
+    "severity": "High",
+    "category": "Allergic Reactions",
+    "description": "A rare, severe disorder of the skin and mucous membranes, usually a reaction to medication. Synonym: SJS."
+  },
+  {
+    "term": "sepsis",
+    "severity": "High",
+    "category": "Infection",
+    "description": "A life-threatening complication of an infection. Synonym: septicemia."
+  },
+  {
+    "term": "septicemia",
+    "severity": "High",
+    "category": "Infection",
+    "description": "Blood poisoning caused by bacteria or their toxins. Synonym: sepsis."
+  },
+  {
+    "term": "septic shock",
+    "severity": "High",
+    "category": "Infection",
+    "description": "A widespread infection causing organ failure and dangerously low blood pressure."
+  },
+  {
+    "term": "bacteremia",
+    "severity": "High",
+    "category": "Infection",
+    "description": "The presence of bacteria in the blood, indicating systemic spread."
+  },
+  {
+    "term": "pneumonia",
+    "severity": "Medium",
+    "category": "Infection",
+    "description": "Infection that inflames air sacs in one or both lungs, which may fill with fluid."
+  },
+  {
+    "term": "urosepsis",
+    "severity": "High",
+    "category": "Infection",
+    "description": "Sepsis caused by an infection in the urinary tract."
+  },
+  {
+    "term": "toxic shock syndrome",
+    "severity": "High",
+    "category": "Infection",
+    "description": "A rare, life-threatening complication of certain bacterial infections. Synonym: TSS."
+  },
+  {
+    "term": "necrotizing fasciitis",
+    "severity": "High",
+    "category": "Infection",
+    "description": "A serious bacterial infection that destroys tissue under the skin. Synonym: flesh-eating disease."
+  },
+  {
+    "term": "gangrene",
+    "severity": "High",
+    "category": "Infection",
+    "description": "Dead tissue caused by an infection or lack of blood flow."
+  },
+  {
+    "term": "severe sepsis",
+    "severity": "High",
+    "category": "Infection",
+    "description": "Sepsis associated with organ dysfunction, hypoperfusion, or hypotension."
+  },
+  {
+    "term": "systemic inflammatory response syndrome",
+    "severity": "Medium",
+    "category": "Infection",
+    "description": "An inflammatory state affecting the whole body. Synonym: SIRS."
+  },
+  {
+    "term": "high fever",
+    "severity": "Medium",
+    "category": "Infection",
+    "description": "Body temperature elevated above 103 degrees Fahrenheit (39.4 C) in adults."
+  },
+  {
+    "term": "peritonitis",
+    "severity": "High",
+    "category": "Infection",
+    "description": "Inflammation of the membrane lining the abdominal wall and covering the abdominal organs."
+  },
+  {
+    "term": "ruptured appendicitis",
+    "severity": "High",
+    "category": "Infection",
+    "description": "Bursted appendix, spilling infectious materials into the abdominal cavity."
+  },
+  {
+    "term": "osteomyelitis",
+    "severity": "Medium",
+    "category": "Infection",
+    "description": "Inflammation of bone caused by an infecting organism."
+  },
+  {
+    "term": "ectopic pregnancy",
+    "severity": "High",
+    "category": "Pregnancy Emergencies",
+    "description": "A pregnancy in which the fertilized egg implants outside the uterus."
+  },
+  {
+    "term": "preeclampsia",
+    "severity": "High",
+    "category": "Pregnancy Emergencies",
+    "description": "A pregnancy complication characterized by high blood pressure and signs of damage to another organ system."
+  },
+  {
+    "term": "eclampsia",
+    "severity": "High",
+    "category": "Pregnancy Emergencies",
+    "description": "Seizures that occur during pregnancy or shortly after giving birth, related to high blood pressure."
+  },
+  {
+    "term": "placental abruption",
+    "severity": "High",
+    "category": "Pregnancy Emergencies",
+    "description": "A serious pregnancy complication in which the placenta detaches from the womb."
+  },
+  {
+    "term": "placenta previa",
+    "severity": "High",
+    "category": "Pregnancy Emergencies",
+    "description": "A condition where the placenta lies low in the uterus and partially or completely covers the cervix."
+  },
+  {
+    "term": "miscarriage",
+    "severity": "Medium",
+    "category": "Pregnancy Emergencies",
+    "description": "The spontaneous loss of a woman's pregnancy before the 20th week. Synonym: spontaneous abortion."
+  },
+  {
+    "term": "spontaneous abortion",
+    "severity": "Medium",
+    "category": "Pregnancy Emergencies",
+    "description": "The spontaneous loss of a woman's pregnancy before the 20th week. Synonym: miscarriage."
+  },
+  {
+    "term": "uterine rupture",
+    "severity": "High",
+    "category": "Pregnancy Emergencies",
+    "description": "A catastrophic tearing of the uterine wall during pregnancy or labor."
+  },
+  {
+    "term": "amniotic fluid embolism",
+    "severity": "High",
+    "category": "Pregnancy Emergencies",
+    "description": "An obstetric emergency in which amniotic fluid enters the maternal blood stream."
+  },
+  {
+    "term": "premature labor",
+    "severity": "Medium",
+    "category": "Pregnancy Emergencies",
+    "description": "Labor that begins before the 37th week of pregnancy."
+  },
+  {
+    "term": "fetal distress",
+    "severity": "High",
+    "category": "Pregnancy Emergencies",
+    "description": "Signs in a pregnant woman before or during childbirth that indicate the fetus is not well."
+  },
+  {
+    "term": "umbilical cord prolapse",
+    "severity": "High",
+    "category": "Pregnancy Emergencies",
+    "description": "An emergency during birth where the umbilical cord exits the cervix before the baby."
+  },
+  {
+    "term": "severe pelvic pain",
+    "severity": "Medium",
+    "category": "Pregnancy Emergencies",
+    "description": "Sharp pain in the lower abdomen or pelvis during pregnancy."
+  },
+  {
+    "term": "hyperemesis gravidarum",
+    "severity": "Medium",
+    "category": "Pregnancy Emergencies",
+    "description": "A severe type of nausea and vomiting during pregnancy."
+  },
+  {
+    "term": "shock",
+    "severity": "High",
+    "category": "General Emergency Symptoms",
+    "description": "A critical condition brought on by the sudden drop in blood flow through the body."
+  },
+  {
+    "term": "unresponsive",
+    "severity": "High",
+    "category": "General Emergency Symptoms",
+    "description": "Inability to react or speak, indicating deep neurological or systemic compromise."
+  },
+  {
+    "term": "difficulty breathing",
+    "severity": "High",
+    "category": "General Emergency Symptoms",
+    "description": "Shortness of breath, laboring to inhale or exhale. Synonym: dyspnea."
+  },
+  {
+    "term": "dyspnea",
+    "severity": "High",
+    "category": "General Emergency Symptoms",
+    "description": "Shortness of breath, laboring to inhale or exhale. Synonym: difficulty breathing."
+  },
+  {
+    "term": "sudden numbness",
+    "severity": "High",
+    "category": "General Emergency Symptoms",
+    "description": "Loss of sensation, especially on one side of the body, indicating a stroke."
+  },
+  {
+    "term": "severe abdominal pain",
+    "severity": "High",
+    "category": "General Emergency Symptoms",
+    "description": "Intense, unbearable pain in the stomach region, warning of an internal rupture."
+  },
+  {
+    "term": "confusion",
+    "severity": "High",
+    "category": "General Emergency Symptoms",
+    "description": "Disorientation, inability to think clearly, indicating hypoxia or infection."
+  },
+  {
+    "term": "disorientation",
+    "severity": "High",
+    "category": "General Emergency Symptoms",
+    "description": "Loss of awareness of time, place, or identity. Synonym: confusion."
+  },
+  {
+    "term": "dizziness",
+    "severity": "Medium",
+    "category": "General Emergency Symptoms",
+    "description": "Sensation of spinning or feeling lightheaded."
+  },
+  {
+    "term": "vertigo",
+    "severity": "Medium",
+    "category": "General Emergency Symptoms",
+    "description": "A sensation of whirling and loss of balance, associated with inner ear or brain symptoms."
+  },
+  {
+    "term": "pallor",
+    "severity": "Medium",
+    "category": "General Emergency Symptoms",
+    "description": "An unhealthy pale appearance."
+  },
+  {
+    "term": "diaphoresis",
+    "severity": "Medium",
+    "category": "General Emergency Symptoms",
+    "description": "Sweating, especially to an unusual degree as a symptom of disease or drug side effect."
+  },
+  {
+    "term": "hypovolemia",
+    "severity": "High",
+    "category": "General Emergency Symptoms",
+    "description": "A state of abnormally low extracellular fluid in the body."
+  },
+  {
+    "term": "severe dehydration",
+    "severity": "Medium",
+    "category": "General Emergency Symptoms",
+    "description": "Extreme loss of body water, affecting metabolic functions."
+  },
+  {
+    "term": "hypotension",
+    "severity": "Medium",
+    "category": "General Emergency Symptoms",
+    "description": "Abnormally low blood pressure."
+  },
+  {
+    "term": "hemodynamic instability",
+    "severity": "High",
+    "category": "General Emergency Symptoms",
+    "description": "Unstable blood pressure and heart rate, requiring immediate critical intervention."
+  }
+]
